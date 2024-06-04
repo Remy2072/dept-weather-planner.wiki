@@ -19,8 +19,18 @@ Op 3 juni zijn mijn team en ik naar DEPT® geweest. We kregen een rondleiding en
 <br>
 [Briefing _ Debriefing _ DEPT®.pdf](https://github.com/user-attachments/files/15567875/Briefing._.Debriefing._.DEPT.pdf)
 
-
 ## Ontwerpen ✏️
+DEPT® heeft voor ons al een gedilateerd design gemaakt in figma.
+
+### Figma design | style guide
+[Figma link](https://www.figma.com/file/OF6FD9FgurzKTF6kw9Utk5/Dept-case---extended-version)
+
 ## Bouwen 🛠️
+### EJS
+### CSS
+### JAVASCRIPT
+### NODE
+
 ## Integreren 👀
+
 ## Testen ✅
