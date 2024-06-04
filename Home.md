@@ -1,11 +1,11 @@
 ## Inleiding
-[Iteratie 1 🔄]()
+[Iteratie 1 🔄](https://github.com/Remy2072/proof-of-concept/wiki/Iteratie-1-%F0%9F%94%84)
 <br>
 <br>
-[Iteratie 2 🔄]()
+[Iteratie 2 🔄](https://github.com/Remy2072/proof-of-concept/wiki/Iteratie-2-%F0%9F%94%84)
 <br>
 <br>
-[Iteratie 3 🔄]()
+[Iteratie 3 🔄](https://github.com/Remy2072/proof-of-concept/wiki/Iteratie-3-%F0%9F%94%84)
 
 ## Definitions of Done
 - [ ] Je hebt gewerkt volgens de verschillende fases van de development-lifecycle en je hebt je werk gedocumenteerd in de Readme en Wiki
