@@ -1,1 +1,24 @@
-.
+## Analyseren 🧐
+In de analyseer fase haal ik de benodigde informatie bij elkaar zodat ik een gestructureerd en overzichtelijk project heb.
+
+### Projectbord
+Ik maak gebruik van een projectbord, in het projectbord hou ik mijn voortgang bij doormiddel van user-story's.
+<br>
+[Link naar projectbord](https://github.com/users/Remy2072/projects/4)
+
+### API
+In dit project maken we gebruik van de API van DEPT®. Van DEPT® kregen we ook en getailleerde instructie hoe we gebruik moeten maken van de API
+<br>
+[API instructie](https://dtnl-frontend-case.vercel.app/fdnd)
+
+### Ontwikkelomgeving 
+Ik ga de code schrijven in de Visual Studio Code-editor. Daarin kloon ik deze repository en installeer ik **NPM**, **Node.js**, en **Nodemon**. Vervolgens ga ik de skeletstructuur van het project in elkaar zetten, zodat ik meteen aan de slag kan.
+
+### Briefing / Debriefing 
+Op 3 juni zijn mijn team en ik naar DEPT® geweest. We kregen een rondleiding en een presentatie over het bedrijf. Daarna heeft DEPT® de opdracht uitgelegd en hebben we als team een briefing/debriefing geschreven.
+
+
+## Ontwerpen ✏️
+## Bouwen 🛠️
+## Integreren 👀
+## Testen ✅
