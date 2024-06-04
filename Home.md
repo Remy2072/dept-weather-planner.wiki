@@ -1,7 +1,9 @@
 ## Inleiding
 [Iteratie 1 🔄]()
 <br>
+<br>
 [Iteratie 2 🔄]()
+<br>
 <br>
 [Iteratie 3 🔄]()
 
