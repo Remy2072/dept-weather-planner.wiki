@@ -16,6 +16,7 @@ Ik ga de code schrijven in de Visual Studio Code-editor. Daarin kloon ik deze re
 
 ### Briefing / Debriefing 
 Op 3 juni zijn mijn team en ik naar DEPT® geweest. We kregen een rondleiding en een presentatie over het bedrijf. Daarna heeft DEPT® de opdracht uitgelegd en hebben we als team een briefing/debriefing geschreven.
+<br>
 [Briefing _ Debriefing _ DEPT®.pdf](https://github.com/user-attachments/files/15567875/Briefing._.Debriefing._.DEPT.pdf)
 
 
