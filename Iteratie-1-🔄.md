@@ -33,4 +33,4 @@ DEPT® heeft voor ons al een gedetailleerd design gemaakt in Figma.
 
 ## Integreren ⚙️
 
-## Testen ✅
+## Testen 👨‍🔬
