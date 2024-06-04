@@ -1,6 +1,8 @@
 ## Inleiding
 [Iteratie 1 🔄]()
+<br>
 [Iteratie 2 🔄]()
+<br>
 [Iteratie 3 🔄]()
 
 ## Definitions of Done
