@@ -31,6 +31,6 @@ DEPT® heeft voor ons al een gedetailleerd design gemaakt in Figma.
 ### JAVASCRIPT
 ### NODE
 
-## Integreren 👀
+## Integreren ⚙️
 
 ## Testen ✅
