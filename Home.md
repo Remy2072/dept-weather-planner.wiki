@@ -1,5 +1,7 @@
 ## Inleiding
-[iteratie 1 🔄]()
+[Iteratie 1 🔄]()
+[Iteratie 2 🔄]()
+[Iteratie 3 🔄]()
 
 ## Definitions of Done
 - [ ] Je hebt gewerkt volgens de verschillende fases van de development-lifecycle en je hebt je werk gedocumenteerd in de Readme en Wiki
