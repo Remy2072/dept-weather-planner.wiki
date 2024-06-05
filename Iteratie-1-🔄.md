@@ -27,6 +27,7 @@ DEPT® heeft voor ons al een gedetailleerd design gemaakt in Figma.
 
 ### Breakdown
 Voor de web pagina heb ik samen met mijn team een breakdown gemaakt zodat we een duidelijk idee hebben wat we nodig hebben kwa html css en js
+<img width="1046" alt="Scherm­afbeelding 2024-06-05 om 16 22 11" src="https://github.com/Remy2072/proof-of-concept/assets/70781820/6aafab54-ab1c-4db2-940b-6aecdae8009a">
 
 ## Bouwen 🛠️
 ### EJS
