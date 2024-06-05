@@ -25,6 +25,9 @@ DEPT® heeft voor ons al een gedetailleerd design gemaakt in Figma.
 ### Figma design | style guide
 [Figma link](https://www.figma.com/file/OF6FD9FgurzKTF6kw9Utk5/Dept-case---extended-version)
 
+### Breakdown
+Voor de web pagina heb ik samen met mijn team een breakdown gemaakt zodat we een duidelijk idee hebben wat we nodig hebben kwa html css en js
+
 ## Bouwen 🛠️
 ### EJS
 ### CSS
