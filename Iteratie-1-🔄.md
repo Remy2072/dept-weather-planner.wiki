@@ -37,4 +37,21 @@ Voor de web pagina heb ik samen met mijn team een breakdown gemaakt zodat we een
 
 ## Integreren ⚙️
 
+### Commits 
+Ik heb tijdens de eerste week aardig wat commits gemaakt. Ik heb een version systeem bedacht waardoor de commits netjes blijven en leesbaar. Iedere keer dat ik een stukje van de site af heb dan maak ik er een commit van.
+<img width="1279" alt="Scherm­afbeelding 2024-06-06 om 21 58 17" src="https://github.com/Remy2072/proof-of-concept/assets/70781820/86bea61f-9963-45da-ae58-c15952796917">
+
+### Live link
+Ik heb de website nog niet live gezet, ik ben momenteel aan het zoeken naar een goede gratis hosting die niet traag is.
+
+
 ## Testen 👨‍🔬
+In deze week heb ik op meerdere manieren getest. 
+
+### User test 
+
+### Responsive 
+
+### Lighthouse test
+
+### HTML Validator 
