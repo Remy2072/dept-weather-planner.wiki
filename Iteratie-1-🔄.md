@@ -44,14 +44,15 @@ Ik heb tijdens de eerste week aardig wat commits gemaakt. Ik heb een version sys
 ### Live link
 Ik heb de website nog niet live gezet, ik ben momenteel aan het zoeken naar een goede gratis hosting die niet traag is.
 
-
 ## Testen 👨‍🔬
 In deze week heb ik op meerdere manieren getest. 
 
 ### User test 
+De user test verliep goed met je toetsenbord alleen kom je overal goed doorheen en kan je alle interactieve delen gebruiken.
 
 ### Responsive 
+De website was responsive op alle versies zo werkten het op mobiel tablet en desktop.
 
 ### Lighthouse test
-
-### HTML Validator 
+De lighthouse test was netjes ik miste alleen een label maar voor de rest was de score meer dan prima.
+<img width="1792" alt="Scherm­afbeelding 2024-06-06 om 22 04 24" src="https://github.com/Remy2072/proof-of-concept/assets/70781820/26389ada-55ed-4ac7-8c70-4edabc405359">
