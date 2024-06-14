@@ -8,7 +8,10 @@ Testplan
 Taken:
 
 Scrollen door de site
-Kijken of er interacties zijn en of ze goed werken
+Wat denk je wat de bedoeling is van deze site.
+Wat voor weer is het.
+Wat zijn dingen die je kan doen.
+Wat zijn dingen die je niet kan doen.
 
 Testresultaten
 Ik heb de gebruikerstest gedaan met:
