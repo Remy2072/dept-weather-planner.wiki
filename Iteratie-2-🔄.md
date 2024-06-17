@@ -120,23 +120,11 @@ const handleScroll = throttle(() => {
     }
 }, 100)
 ```
+## Integreren ⚙️
+Ik heb eigenlijk precies hetzelfde gewerkt als in week 1 maar ik heb de website ook live gezet.
+[live link](https://dept-r-weather-planner.onrender.com/)
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Testen
+### Testen 👨‍🔬
 In de testfase controleer je of jouw aanpassingen werken zoals bedoeld en pas je zo nodig jouw ontwerp of de code aan om te beantwoorden aan jouw bevindingen.
 
 User Testing
@@ -152,4 +140,18 @@ Wat zijn dingen die je kan doen.
 Wat zijn dingen die je niet kan doen.
 
 Testresultaten
-Ik heb de gebruikerstest gedaan met:
+Ik heb de gebruikerstest gedaan met: Jaymar
+
+### Jay feedback 
+
+### Wat kan je doe op deze site
+Je kan het weer bekijken en je krijgt recomendstions over activiteiten
+
+### Hoeveel graden is het nu
+ik zag boven aan gelijk dat het 47 graden is 
+
+### Welke activiteiten kan je met dit weer doen
+momenteel is het nog niet gestoffeerd en zie ik dat je alles kan doen met elke weersomstandigheden
+
+### Zelf testen
+Ik heb alle ejs bestanden gehaald door de w3c validator om te kijken of mijn html goed was gelukkig klopte alles en kon ik verder. Ik heb verschillende stukjes code in area-2 wel opnieuw moeten maken omdat ik iedere x met een betere oplossing kwam omdat het toch niet 100% perfect was. Daarnaast heb ik bij ieder gedeelte de test fases van week 1 aangehouden.
