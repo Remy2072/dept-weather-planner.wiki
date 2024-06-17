@@ -1,3 +1,13 @@
+## Analyseren 🧐
+
+### Principes & Conventies
+Ik heb verschillende principes & conventies gebruikt tijdens dit project n di gebruik ik ook bij ieder component om het op te bouwen zo is het een mooi project wat denkt aan alle soorten users.
+
+- Mobile first
+- Progressive enhancement
+- Indenting 4 spaces / 2 tabs
+- Px to REM 
+
 ## Bouwen 🛠️
 In week 2 heb ik de laatste twee componenten gemaakt. Ik begon met alles hard code erin te zetten zodat de styling er was en zodat de website aangevuld was voor de presentatie. Verder in de week ben ik begonnen met data ophalen en een heleboel schoonheidsfoutjes in de code weg te halen zodat de site en netter uit zag.
 
