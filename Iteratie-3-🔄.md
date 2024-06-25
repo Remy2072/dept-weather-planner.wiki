@@ -69,4 +69,7 @@ if (Array.isArray(forecast.forecast)) {
 ```
 
 ## Testen 👨‍🔬
-Alles wat ik heb getest heb ik lokaal getest ik heb geen errors gekregen.
+Ik heb een lighthouse test gemaakt, de score was redelijk maar kon beter het was een totaal van 87. Daarnaast heb ik ook een lighthouse test gedaan op performence, die score was wel hoog een totaal van 93. Verder heb ik ook na de sprint review een user test gedaan met een senior developer van dept. Hij vond dat de site er goed uit zag maar een kleine bug kon ik beter oplossen door de submit forms een minimale pixels grootte te geven 16px daardoor kon het sumbit form niet inzoomen op iphone als je er op klikt.
+
+## Sprint review met DEPT 
+Afgelopen donderdag was ik samen met mijn team naar het kantoor gegaan van dept, daar hebben wij onze projecten gepresenteerd en kregeven we feedback op de site en op de code. Ze vonden dat ik het heel goed had gemaakt het leek 1 op 1 van het design. Verder vonden ze de code heel netjes.
