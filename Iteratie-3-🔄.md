@@ -1,6 +1,14 @@
 ## Analyseren 🧐
 In week 3 moesten we elkaar code refactoren Mohammed keek naar mijn bestanden liep er zorgvuldig doorheen. Uiteindelijk heeft hij een pull request gemaakt die ik heb bekeken en vervolgens heb doorgevoerd.
 
+### Principes & Conventies
+Ik heb verschillende principes & conventies gebruikt tijdens dit project n di gebruik ik ook bij ieder component om het op te bouwen zo is het een mooi project wat denkt aan alle soorten users.
+
+- Mobile first
+- Progressive enhancement
+- Indenting 4 spaces / 2 tabs
+- Px to REM 
+
 ## Bouwen 🛠️
 Alle componenten waren al gebouwd aan het einde van week 2, ik heb er wel voor gezorgd dat de datum van utc naar de dag met de datum is veranderd.
 
@@ -66,6 +74,20 @@ if (Array.isArray(forecast.forecast)) {
             forecast.dayOfWeek = day + " " + date2 + "th " + month;
         });
     }
+```
+
+## Observer &  transitions.
+Van de docent kreeg ik de opdracht om gebruik te maken van een observer en een view transition. Ik heb de opdarachten samengevoegd en een interactie gemaakt.
+```
+document.body.classList.remove('no-js');
+
+const observer = new IntersectionObserver((entries) => {
+    entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+            entry.target.classList.add("show");
+        }
+    });
+});
 ```
 
 ## Testen 👨‍🔬
